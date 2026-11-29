@@ -41,6 +41,5 @@ Thumbs.db
 # Logs
 *.log
 
-# Docs / Blog
-docs/blog/
-
+# Book practice
+books
