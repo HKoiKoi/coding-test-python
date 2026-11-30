@@ -9,7 +9,7 @@
 """
 
 
-# 1. flag가 true일 때와 false일 떄를 분기한다.
+# 1. flag가 true일 때와 false일 때를 분기한다.
 # 2. flag가 true인 경우 a + b를 반환한다.
 # 3. flag가 false인 경우 a - b를 반환한다.
 def solution(a, b, flag):

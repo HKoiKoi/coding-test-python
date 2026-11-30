@@ -10,4 +10,6 @@
 
 
 def solution(array):
-    return [max(array), array.index(max(array))]
+    max_number = max(array)
+
+    return [max_number, array.index(max_number)]
