@@ -13,6 +13,7 @@ Python으로 풀이한 코딩 테스트 문제들을 정리하는 저장소입�
 coding-test-python/
 ├── baekjoon/
 │   ├── array/          # 배열
+│   ├── math/           # 수학
 │   └── string/         # 문자열
 └── programmers/
     ├── arithmetic/     # 사칙연산
@@ -108,18 +109,21 @@ coding-test-python/
 | 36  | 2026-11-29 | 120816 | [피자 나눠 먹기 (3)](https://school.programmers.co.kr/learn/courses/30/lessons/120816)              | 수학     | Lv.0   | 3분       | O(1)                    | 성공      | [120816_sharing_pizza_3](programmers/math/120816_sharing_pizza_3.py)                                                       |
 | 37  | 2026-11-29 | 120817 | [배열의 평균값](https://school.programmers.co.kr/learn/courses/30/lessons/120817)                   | 배열     | Lv.0   | 2분       | O(N)                    | 성공      | [120817_average_value_of_array](programmers/array/120817_average_value_of_array.py)                                        |
 | 38  | 2026-11-30 | 120904 | [숫자 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/120904)                       | 문자열   | Lv.0   | 15분 초과 |                         | 풀이 참고 | [120904_find_digit](programmers/string//120904_find_digit.py)                                                              |
+| 39  | 2026-11-30 | 12921  | [소수 찾기](https://acmicpc.net/problem/1929)                                                       | 수학     | Lv.1   | 6분       | O(N log(log N))         | 성공      | [12921_find_prime_numbers](programmers/math/12921_find_prime_numbers.py)                                                   |
 
 ### 백준
 
-| #   | 풀이 날짜  | 번호  | 문제                                             | 유형   | 난이도   | 소요 시간 | 시간 복잡도 | 결과 | 풀이                                                          |
-| --- | ---------- | ----- | ------------------------------------------------ | ------ | -------- | --------- | ----------- | ---- | ------------------------------------------------------------- |
-| 1   | 2026-11-29 | 2562  | [최댓값](https://acmicpc.net/problem/2562)       | 배열   | Bronze.3 | 5분       | O(N)        | 성공 | [2562_maximum](baekjoon/array/2562_maximum.py)                |
-| 2   | 2026-11-30 | 10809 | [알파벳 찾기](https://acmicpc.net/problem/10809) | 문자열 | Bronze.2 | 13분      | O(N)        | 성공 | [10809_find_alphabet](baekjoon/string/10809_find_alphabet.py) |
+| #   | 풀이 날짜  | 번호  | 문제                                             | 유형   | 난이도   | 소요 시간 | 시간 복잡도 | 결과      | 풀이                                                                |
+| --- | ---------- | ----- | ------------------------------------------------ | ------ | -------- | --------- | ----------- | --------- | ------------------------------------------------------------------- |
+| 1   | 2026-11-29 | 2562  | [최댓값](https://acmicpc.net/problem/2562)       | 배열   | Bronze.3 | 5분       | O(N)        | 성공      | [2562_maximum](baekjoon/array/2562_maximum.py)                      |
+| 2   | 2026-11-30 | 10809 | [알파벳 찾기](https://acmicpc.net/problem/10809) | 문자열 | Bronze.2 | 13분      | O(N)        | 성공      | [10809_find_alphabet](baekjoon/string/10809_find_alphabet.py)       |
+| 3   | 2026-11-30 | 1929  | [소수 구하기](https://acmicpc.net/problem/1929)  | 수학   | Silver.3 | 30분 초과 |             | 풀이 참고 | [1929_find_prime_numbers](baekjoon/math/1929_find_prime_numbers.py) |
 
 ## 재풀이 목록
 
 ### 프로그래머스
 
-| 번호   | 문제                                                                          | 1일 후 예정일 | 1일 후 결과 | 3일 후 예정일 | 3일 후 결과 | 7일 후 예정일 | 7일 후 결과 |
-| ------ | ----------------------------------------------------------------------------- | ------------- | ----------- | ------------- | ----------- | ------------- | ----------- |
-| 120904 | [숫자 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/120904) | 2026-12-01    |             | 2026-12-03    |             | 2026-12-07    |             |
+| 플랫폼       | 번호   | 문제                                                                          | 1일 후 예정일 | 1일 후 결과 | 3일 후 예정일 | 3일 후 결과 | 7일 후 예정일 | 7일 후 결과 |
+| ------------ | ------ | ----------------------------------------------------------------------------- | ------------- | ----------- | ------------- | ----------- | ------------- | ----------- |
+| 프로그래머스 | 120904 | [숫자 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/120904) | 2026-12-01    |             | 2026-12-03    |             | 2026-12-07    |             |
+| 백준         | 1929   | [소수 구하기](https://acmicpc.net/problem/1929)                               | 2026-12-01    |             | 2026-12-03    |             | 2026-12-07    |             |
