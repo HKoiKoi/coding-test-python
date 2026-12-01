@@ -7,3 +7,4 @@
 | 1   | 2026-11-29 | 2562  | [최댓값](https://acmicpc.net/problem/2562)       | 배열   | Bronze.3 | 5분                   | O(N)            | 성공                  | [2562_maximum](array/2562_maximum.py)                      |
 | 2   | 2026-11-30 | 10809 | [알파벳 찾기](https://acmicpc.net/problem/10809) | 문자열 | Bronze.2 | 13분                  | O(N)            | 성공                  | [10809_find_alphabet](string/10809_find_alphabet.py)       |
 | 3   | 2026-11-30 | 1929  | [소수 구하기](https://acmicpc.net/problem/1929)  | 수학   | Silver.3 | 30분 초과 → 19분(1일) | O(N log(log N)) | 풀이 참고 → 성공(1일) | [1929_find_prime_numbers](math/1929_find_prime_numbers.py) |
+| 4   | 2026-12-01 | 1439  | [뒤집기](https://acmicpc.net/problem/1439)       | 문자열 | Silver.5 | 12분                  | O(N)            | 성공                  | [1439_flip](string/1439_flip.py)                           |
