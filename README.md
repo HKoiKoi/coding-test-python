@@ -70,7 +70,7 @@ coding-test-python/
 
 ## 풀이 현황
 
-- **전체:** 44문제 ([프로그래머스](programmers/README.md) 40문제 · [백준](baekjoon/README.md) 4문제)
+- **전체:** 45문제 ([프로그래머스](programmers/README.md) 40문제 · [백준](baekjoon/README.md) 5문제)
 
 ### [프로그래머스](programmers/README.md) (40문제)
 
@@ -78,11 +78,11 @@ coding-test-python/
 | ---- | ---- | ---- | ---- | ---- |
 | 38   | 2    | 0    | 0    | 40   |
 
-### [백준](baekjoon/README.md) (4문제)
+### [백준](baekjoon/README.md) (5문제)
 
 | Bronze | Silver | Gold | 합계 |
 | ------ | ------ | ---- | ---- |
-| 2      | 2      | 0    | 4    |
+| 2      | 3      | 0    | 5    |
 
 ## 재풀이 목록
 
@@ -91,3 +91,4 @@ coding-test-python/
 | 프로그래머스 | 120904 | [숫자 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/120904)     | 2026-12-01    | 성공        | 2026-12-03    | 성공        | 2026-12-07    |             |
 | 백준         | 1929   | [소수 구하기](https://acmicpc.net/problem/1929)                                   | 2026-12-01    | 성공        | 2026-12-03    | 성공        | 2026-12-07    |             |
 | 프로그래머스 | 140108 | [문자열 나누기](https://school.programmers.co.kr/learn/courses/30/lessons/140108) | 2026-12-02    | 성공        | 2026-12-04    |             | 2026-12-08    |             |
+| 백준         | 1158   | [요세푸스 문제](https://acmicpc.net/problem/1158)                                 | 2026-12-04    |             | 2026-12-06    |             | 2026-12-10    |             |
