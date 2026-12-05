@@ -92,4 +92,4 @@ coding-test-python/
 | 백준         | 1929   | [소수 구하기](https://acmicpc.net/problem/1929)                                   | 2026-12-01    | 성공        | 2026-12-03    | 성공        | 2026-12-07    |             |
 | 프로그래머스 | 140108 | [문자열 나누기](https://school.programmers.co.kr/learn/courses/30/lessons/140108) | 2026-12-02    | 성공        | 2026-12-04    | 성공        | 2026-12-08    |             |
 | 백준         | 1158   | [요세푸스 문제](https://acmicpc.net/problem/1158)                                 | 2026-12-04    | 성공        | 2026-12-06    |             | 2026-12-10    |             |
-| 프로그래머스 | 181930 | [주사위 게임 2](https://school.programmers.co.kr/learn/courses/30/lessons/181930) | 2026-12-05    |             | 2026-12-07    |             | 2026-12-11    |             |
+| 프로그래머스 | 181930 | [주사위 게임 2](https://school.programmers.co.kr/learn/courses/30/lessons/181930) | 2026-12-05    | 성공        | 2026-12-07    |             | 2026-12-11    |             |
