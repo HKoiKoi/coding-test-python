@@ -20,6 +20,7 @@ coding-test-python/
     ├── arithmetic/     # 사칙연산
     ├── array/          # 배열
     ├── conditionals/   # 조건문
+    ├── loop/           # 반복문
     ├── math/           # 수학
     ├── operation/      # 연산
     ├── output/         # 출력
@@ -70,13 +71,13 @@ coding-test-python/
 
 ## 풀이 현황
 
-- **전체:** 50문제 ([프로그래머스](programmers/README.md) 45문제 · [백준](baekjoon/README.md) 5문제)
+- **전체:** 55문제 ([프로그래머스](programmers/README.md) 50문제 · [백준](baekjoon/README.md) 5문제)
 
-### [프로그래머스](programmers/README.md) (45문제)
+### [프로그래머스](programmers/README.md) (50문제)
 
 | Lv.0 | Lv.1 | Lv.2 | Lv.3 | 합계 |
 | ---- | ---- | ---- | ---- | ---- |
-| 43   | 2    | 0    | 0    | 45   |
+| 48   | 2    | 0    | 0    | 50   |
 
 ### [백준](baekjoon/README.md) (5문제)
 
