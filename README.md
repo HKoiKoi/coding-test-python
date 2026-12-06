@@ -71,13 +71,13 @@ coding-test-python/
 
 ## 풀이 현황
 
-- **전체:** 60문제 ([프로그래머스](programmers/README.md) 55문제 · [백준](baekjoon/README.md) 5문제)
+- **전체:** 65문제 ([프로그래머스](programmers/README.md) 60문제 · [백준](baekjoon/README.md) 5문제)
 
-### [프로그래머스](programmers/README.md) (55문제)
+### [프로그래머스](programmers/README.md) (60문제)
 
 | Lv.0 | Lv.1 | Lv.2 | Lv.3 | 합계 |
 | ---- | ---- | ---- | ---- | ---- |
-| 53   | 2    | 0    | 0    | 55   |
+| 58   | 2    | 0    | 0    | 60   |
 
 ### [백준](baekjoon/README.md) (5문제)
 
