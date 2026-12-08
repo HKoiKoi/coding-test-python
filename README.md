@@ -71,19 +71,19 @@ coding-test-python/
 
 ## 풀이 현황
 
-- **전체:** 67문제 ([프로그래머스](programmers/README.md) 61문제 · [백준](baekjoon/README.md) 6문제)
+- **전체:** 69문제 ([프로그래머스](programmers/README.md) 62문제 · [백준](baekjoon/README.md) 7문제)
 
-### [프로그래머스](programmers/README.md) (61문제)
+### [프로그래머스](programmers/README.md) (62문제)
 
 | Lv.0 | Lv.1 | Lv.2 | Lv.3 | 합계 |
 | ---- | ---- | ---- | ---- | ---- |
-| 58   | 2    | 1    | 0    | 61   |
+| 58   | 2    | 1    | 1    | 62   |
 
-### [백준](baekjoon/README.md) (6문제)
+### [백준](baekjoon/README.md) (7문제)
 
 | Bronze | Silver | Gold | 합계 |
 | ------ | ------ | ---- | ---- |
-| 3      | 3      | 0    | 6    |
+| 3      | 3      | 1    | 7    |
 
 ## 재풀이 목록
 
@@ -95,3 +95,4 @@ coding-test-python/
 | 백준         | 1158   | [요세푸스 문제](https://acmicpc.net/problem/1158)                                 | 2026-12-04    | 성공        | 2026-12-06    | 성공        | 2026-12-10    |             |
 | 프로그래머스 | 181930 | [주사위 게임 2](https://school.programmers.co.kr/learn/courses/30/lessons/181930) | 2026-12-05    | 성공        | 2026-12-07    | 성공        | 2026-12-11    |             |
 | 프로그래머스 | 181921 | [배열 만들기 2](https://school.programmers.co.kr/learn/courses/30/lessons/181921) | 2026-12-06    | 성공        | 2026-12-08    | 성공        | 2026-12-12    |             |
+| 백준         | 17609  | [회문](https://acmicpc.net/problem/17609)                                         | 2026-12-09    |             | 2026-12-11    |             | 2026-12-15    |             |
