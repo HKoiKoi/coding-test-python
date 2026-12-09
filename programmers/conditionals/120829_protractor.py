@@ -18,6 +18,3 @@ def solution(angle):
         return 1
     else:
         return 3
-
-
-ww
