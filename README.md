@@ -20,7 +20,8 @@ coding-test-python/
     ├── arithmetic/     # 사칙연산
     ├── array/          # 배열
     ├── conditionals/   # 조건문
-    ├── loops/           # 반복문
+    ├── implementation/ # 구현 ⋅ 시뮬레이션
+    ├── loops/          # 반복문
     ├── math/           # 수학
     ├── operation/      # 연산
     ├── output/         # 출력
@@ -71,13 +72,13 @@ coding-test-python/
 
 ## 풀이 현황
 
-- **전체:** 69문제 ([프로그래머스](programmers/README.md) 62문제 · [백준](baekjoon/README.md) 7문제)
+- **전체:** 80문제 ([프로그래머스](programmers/README.md) 73문제 · [백준](baekjoon/README.md) 7문제)
 
-### [프로그래머스](programmers/README.md) (62문제)
+### [프로그래머스](programmers/README.md) (73문제)
 
 | Lv.0 | Lv.1 | Lv.2 | Lv.3 | 합계 |
 | ---- | ---- | ---- | ---- | ---- |
-| 58   | 2    | 1    | 1    | 62   |
+| 69   | 2    | 1    | 1    | 73   |
 
 ### [백준](baekjoon/README.md) (7문제)
 
@@ -95,4 +96,4 @@ coding-test-python/
 | 백준         | 1158   | [요세푸스 문제](https://acmicpc.net/problem/1158)                                 | 2026-12-04    | 성공        | 2026-12-06    | 성공        | 2026-12-10    |             |
 | 프로그래머스 | 181930 | [주사위 게임 2](https://school.programmers.co.kr/learn/courses/30/lessons/181930) | 2026-12-05    | 성공        | 2026-12-07    | 성공        | 2026-12-11    |             |
 | 프로그래머스 | 181921 | [배열 만들기 2](https://school.programmers.co.kr/learn/courses/30/lessons/181921) | 2026-12-06    | 성공        | 2026-12-08    | 성공        | 2026-12-12    |             |
-| 백준         | 17609  | [회문](https://acmicpc.net/problem/17609)                                         | 2026-12-09    |             | 2026-12-11    |             | 2026-12-15    |             |
+| 백준         | 17609  | [회문](https://acmicpc.net/problem/17609)                                         | 2026-12-09    | 성공        | 2026-12-11    |             | 2026-12-15    |             |
