@@ -26,6 +26,7 @@ coding-test-python/
     ├── math/           # 수학
     ├── operation/      # 연산
     ├── output/         # 출력
+    ├── sort/           # 정렬
     ├── string/         # 문자열
     └── README.md       # 프로그래머스 풀이 목록
 ```
