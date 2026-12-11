@@ -74,13 +74,13 @@ coding-test-python/
 
 ## 풀이 현황
 
-- **전체:** 98문제 ([프로그래머스](programmers/README.md) 91문제 · [백준](baekjoon/README.md) 7문제)
+- **전체:** 116문제 ([프로그래머스](programmers/README.md) 109문제 · [백준](baekjoon/README.md) 7문제)
 
-### [프로그래머스](programmers/README.md) (91문제)
+### [프로그래머스](programmers/README.md) (109문제)
 
 | Lv.0 | Lv.1 | Lv.2 | Lv.3 | 합계 |
 | ---- | ---- | ---- | ---- | ---- |
-| 87   | 2    | 1    | 1    | 91   |
+| 105  | 2    | 1    | 1    | 109  |
 
 ### [백준](baekjoon/README.md) (7문제)
 
@@ -100,3 +100,4 @@ coding-test-python/
 | 프로그래머스 | 181921 | [배열 만들기 2](https://school.programmers.co.kr/learn/courses/30/lessons/181921)           | 2026-12-06    | 성공        | 2026-12-08    | 성공        | 2026-12-12    |             |
 | 백준         | 17609  | [회문](https://acmicpc.net/problem/17609)                                                   | 2026-12-09    | 성공        | 2026-12-11    |             | 2026-12-15    |             |
 | 프로그래머스 | 120840 | [구슬을 나누는 경우의 수](https://school.programmers.co.kr/learn/courses/30/lessons/120840) | 2026-12-10    | 성공        | 2026-12-12    |             | 2026-12-16    |             |
+| 프로그래머스 | 120852 | [소인수분해](https://school.programmers.co.kr/learn/courses/30/lessons/120852)              | 2026-12-11    |             | 2026-12-13    |             | 2026-12-17    |             |
