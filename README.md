@@ -96,8 +96,8 @@ coding-test-python/
 | 백준         | 1929   | [소수 구하기](https://acmicpc.net/problem/1929)                                             | 2026-12-01    | 성공        | 2026-12-03    | 성공        | 2026-12-07    | 성공        |
 | 프로그래머스 | 140108 | [문자열 나누기](https://school.programmers.co.kr/learn/courses/30/lessons/140108)           | 2026-12-02    | 성공        | 2026-12-04    | 성공        | 2026-12-08    | 성공        |
 | 백준         | 1158   | [요세푸스 문제](https://acmicpc.net/problem/1158)                                           | 2026-12-04    | 성공        | 2026-12-06    | 성공        | 2026-12-10    | 성공        |
-| 프로그래머스 | 181930 | [주사위 게임 2](https://school.programmers.co.kr/learn/courses/30/lessons/181930)           | 2026-12-05    | 성공        | 2026-12-07    | 성공        | 2026-12-11    |             |
+| 프로그래머스 | 181930 | [주사위 게임 2](https://school.programmers.co.kr/learn/courses/30/lessons/181930)           | 2026-12-05    | 성공        | 2026-12-07    | 성공        | 2026-12-11    | 성공        |
 | 프로그래머스 | 181921 | [배열 만들기 2](https://school.programmers.co.kr/learn/courses/30/lessons/181921)           | 2026-12-06    | 성공        | 2026-12-08    | 성공        | 2026-12-12    |             |
-| 백준         | 17609  | [회문](https://acmicpc.net/problem/17609)                                                   | 2026-12-09    | 성공        | 2026-12-11    |             | 2026-12-15    |             |
+| 백준         | 17609  | [회문](https://acmicpc.net/problem/17609)                                                   | 2026-12-09    | 성공        | 2026-12-11    | 성공        | 2026-12-15    |             |
 | 프로그래머스 | 120840 | [구슬을 나누는 경우의 수](https://school.programmers.co.kr/learn/courses/30/lessons/120840) | 2026-12-10    | 성공        | 2026-12-12    |             | 2026-12-16    |             |
-| 프로그래머스 | 120852 | [소인수분해](https://school.programmers.co.kr/learn/courses/30/lessons/120852)              | 2026-12-11    |             | 2026-12-13    |             | 2026-12-17    |             |
+| 프로그래머스 | 120852 | [소인수분해](https://school.programmers.co.kr/learn/courses/30/lessons/120852)              | 2026-12-11    | 성공        | 2026-12-13    |             | 2026-12-17    |             |
