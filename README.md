@@ -19,6 +19,7 @@ coding-test-python/
 └── programmers/
     ├── arithmetic/     # 사칙연산
     ├── array/          # 배열
+    ├── bfs_dfs/        # BFS/DFS
     ├── conditionals/   # 조건문
     ├── hash/           # 해시
     ├── implementation/ # 구현 ⋅ 시뮬레이션
@@ -74,13 +75,13 @@ coding-test-python/
 
 ## 풀이 현황
 
-- **전체:** 116문제 ([프로그래머스](programmers/README.md) 109문제 · [백준](baekjoon/README.md) 7문제)
+- **전체:** 117문제 ([프로그래머스](programmers/README.md) 110문제 · [백준](baekjoon/README.md) 7문제)
 
 ### [프로그래머스](programmers/README.md) (109문제)
 
 | Lv.0 | Lv.1 | Lv.2 | Lv.3 | 합계 |
 | ---- | ---- | ---- | ---- | ---- |
-| 105  | 2    | 1    | 1    | 109  |
+| 105  | 2    | 2    | 1    | 110  |
 
 ### [백준](baekjoon/README.md) (7문제)
 
