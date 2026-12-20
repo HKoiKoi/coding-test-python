@@ -102,4 +102,4 @@ coding-test-python/
 | 백준         | 17609  | [회문](https://acmicpc.net/problem/17609)                                                       | 2026-12-09    | 성공        | 2026-12-11    | 성공        | 2026-12-15    | 성공        |
 | 프로그래머스 | 120840 | [구슬을 나누는 경우의 수](https://school.programmers.co.kr/learn/courses/30/lessons/120840)     | 2026-12-10    | 성공        | 2026-12-12    | 성공        | 2026-12-16    | 성공        |
 | 프로그래머스 | 120852 | [소인수분해](https://school.programmers.co.kr/learn/courses/30/lessons/120852)                  | 2026-12-11    | 성공        | 2026-12-13    | 성공        | 2026-12-17    | 성공        |
-| 프로그래머스 | 181881 | [조건에 맞게 수열 변환하기 2](https://school.programmers.co.kr/learn/courses/30/lessons/181881) | 2026-12-18    | 성공        | 2026-12-20    |             | 2026-12-24    |             |
+| 프로그래머스 | 181881 | [조건에 맞게 수열 변환하기 2](https://school.programmers.co.kr/learn/courses/30/lessons/181881) | 2026-12-18    | 성공        | 2026-12-20    | 성공        | 2026-12-24    |             |
