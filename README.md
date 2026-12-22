@@ -14,6 +14,7 @@ coding-test-python/
 ├── baekjoon/
 │   ├── array/          # 배열
 │   ├── math/           # 수학
+│   ├── stack_queue/    # 스택/큐
 │   ├── string/         # 문자열
 │   └── README.md       # 백준 풀이 목록
 └── programmers/
@@ -28,6 +29,7 @@ coding-test-python/
     ├── operation/      # 연산
     ├── output/         # 출력
     ├── sort/           # 정렬
+    ├── stack_queue/    # 스택/큐
     ├── string/         # 문자열
     └── README.md       # 프로그래머스 풀이 목록
 ```
@@ -75,19 +77,19 @@ coding-test-python/
 
 ## 풀이 현황
 
-- **전체:** 137문제 ([프로그래머스](programmers/README.md) 130문제 · [백준](baekjoon/README.md) 7문제)
+- **전체:** 140문제 ([프로그래머스](programmers/README.md) 131문제 · [백준](baekjoon/README.md) 9문제)
 
-### [프로그래머스](programmers/README.md) (130문제)
+### [프로그래머스](programmers/README.md) (131문제)
 
 | Lv.0 | Lv.1 | Lv.2 | Lv.3 | 합계 |
 | ---- | ---- | ---- | ---- | ---- |
-| 125  | 2    | 2    | 1    | 130  |
+| 125  | 2    | 3    | 1    | 131  |
 
-### [백준](baekjoon/README.md) (7문제)
+### [백준](baekjoon/README.md) (9문제)
 
 | Bronze | Silver | Gold | 합계 |
 | ------ | ------ | ---- | ---- |
-| 3      | 3      | 1    | 7    |
+| 3      | 4      | 2    | 9    |
 
 ## 재풀이 목록
 
@@ -103,3 +105,6 @@ coding-test-python/
 | 프로그래머스 | 120840 | [구슬을 나누는 경우의 수](https://school.programmers.co.kr/learn/courses/30/lessons/120840)     | 2026-12-10    | 성공        | 2026-12-12    | 성공        | 2026-12-16    | 성공        |
 | 프로그래머스 | 120852 | [소인수분해](https://school.programmers.co.kr/learn/courses/30/lessons/120852)                  | 2026-12-11    | 성공        | 2026-12-13    | 성공        | 2026-12-17    | 성공        |
 | 프로그래머스 | 181881 | [조건에 맞게 수열 변환하기 2](https://school.programmers.co.kr/learn/courses/30/lessons/181881) | 2026-12-18    | 성공        | 2026-12-20    | 성공        | 2026-12-24    |             |
+| 프로그래머스 | 42584  | [주식가격](https://school.programmers.co.kr/learn/courses/30/lessons/42584)                     | 2026-12-23    |             | 2026-12-25    |             | 2026-12-29    |             |
+| 백준         | 2493   | [탑](https://acmicpc.net/problem/2493)                                                          | 2026-12-23    |             | 2026-12-25    |             | 2026-12-29    |             |
+| 백준         | 1874   | [스택 수열](https://acmicpc.net/problem/1874)                                                   | 2026-12-23    |             | 2026-12-25    |             | 2026-12-29    |             |
