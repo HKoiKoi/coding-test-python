@@ -9,27 +9,27 @@
 """
 
 
-# 1. prices의 길이를 변수로 저장하고, 정답 배열은 0으로, 시간을 담을 스택은 빈 배열로 초기화한다.
-# 2. 0부터 prices의 길이만큼 순회한다.
-# 3. 스택이 비어있지 않고, 스택 맨 위 시간의 가격이 현재 가격보다 클 동안 반복한다.
-# 4. 스택에서 해당 시간을 꺼내고, 현재 시간과의 차이를 정답 배열에 저장한다.
-# 5. 현재 시간을 스택에 추가한다.
-# 6. 순회가 끝난 뒤 스택에 남은 시간들은 끝까지 가격이 떨어지지 않은 것이므로, 스택이 빌 때까지 꺼내어 마지막 시간에서 뺀 값을 정답 배열에 기록한다.
-# 7. 정답 배열을 반환한다.
+# 1. 정답 배열을 prices의 크기 만큼 0으로 초기화한다.
+# 2. 과거 시간을 저장할 스택을 추가한다.
+# 3. 0부터 prices의 길이만큼 반복한다.
+# 4. 스택이 비어있지 않고 스택의 마지막 시간의 주식 가격이 현재 시간의 주식보다 큰지 반복하여 체크한다.
+# 5. 가격이 떨어졌다면 정답 배열의 현재 시간의 값을 현재 시간 - 마지막 시간으로 대입하고 스택에서 마지막 시간을 제거한다.
+# 6. 스택이 비어있거나 스택의 마지막 시간의 주식 가격이 현재 시간의 주식보다 크지 않으면 스택에 현재 시간을 추가한다.
+# 7. 0부터 prices의 길이만큼 반복을 완료했다면 주식 시간동안 가격이 떨어지지 않은 것이므로 prices의 크기 - 1에서 스택의 남은 시간만큼 빼서 정답 배열의 해당 초에 대입한다.
+# 8. 정답 배열을 반환한다.
 def solution(prices):
-    length = len(prices)
-    answer = [0] * length
-    stack = []
+    answer = [0] * len(prices)
+    past_seconds = []
 
-    for i in range(length):
-        while stack and prices[stack[-1]] > prices[i]:
-            top = stack.pop()
-            answer[top] = i - top
+    for i in range(len(prices)):
+        while past_seconds and prices[past_seconds[-1]] > prices[i]:
+            second = past_seconds.pop()
+            answer[second] = i - second
 
-        stack.append(i)
+        past_seconds.append(i)
 
-    while stack:
-        top = stack.pop()
-        answer[top] = length - 1 - top
+    while past_seconds:
+        second = past_seconds.pop()
+        answer[second] = len(prices) - 1 - second
 
     return answer
