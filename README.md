@@ -77,13 +77,13 @@ coding-test-python/
 
 ## 풀이 현황
 
-- **전체:** 144문제 ([프로그래머스](programmers/README.md) 135문제 · [백준](baekjoon/README.md) 9문제)
+- **전체:** 150문제 ([프로그래머스](programmers/README.md) 141문제 · [백준](baekjoon/README.md) 9문제)
 
-### [프로그래머스](programmers/README.md) (135문제)
+### [프로그래머스](programmers/README.md) (141문제)
 
 | Lv.0 | Lv.1 | Lv.2 | Lv.3 | 합계 |
 | ---- | ---- | ---- | ---- | ---- |
-| 127  | 4    | 3    | 1    | 135  |
+| 133  | 4    | 3    | 1    | 141  |
 
 ### [백준](baekjoon/README.md) (9문제)
 
@@ -104,7 +104,7 @@ coding-test-python/
 | 백준         | 17609  | [회문](https://acmicpc.net/problem/17609)                                                       | 2026-12-09    | 성공        | 2026-12-11    | 성공        | 2026-12-15    | 성공        |
 | 프로그래머스 | 120840 | [구슬을 나누는 경우의 수](https://school.programmers.co.kr/learn/courses/30/lessons/120840)     | 2026-12-10    | 성공        | 2026-12-12    | 성공        | 2026-12-16    | 성공        |
 | 프로그래머스 | 120852 | [소인수분해](https://school.programmers.co.kr/learn/courses/30/lessons/120852)                  | 2026-12-11    | 성공        | 2026-12-13    | 성공        | 2026-12-17    | 성공        |
-| 프로그래머스 | 181881 | [조건에 맞게 수열 변환하기 2](https://school.programmers.co.kr/learn/courses/30/lessons/181881) | 2026-12-18    | 성공        | 2026-12-20    | 성공        | 2026-12-24    |             |
+| 프로그래머스 | 181881 | [조건에 맞게 수열 변환하기 2](https://school.programmers.co.kr/learn/courses/30/lessons/181881) | 2026-12-18    | 성공        | 2026-12-20    | 성공        | 2026-12-24    | 성공        |
 | 프로그래머스 | 42584  | [주식가격](https://school.programmers.co.kr/learn/courses/30/lessons/42584)                     | 2026-12-23    | 성공        | 2026-12-25    |             | 2026-12-29    |             |
 | 백준         | 2493   | [탑](https://acmicpc.net/problem/2493)                                                          | 2026-12-23    | 성공        | 2026-12-25    |             | 2026-12-29    |             |
 | 백준         | 1874   | [스택 수열](https://acmicpc.net/problem/1874)                                                   | 2026-12-23    | 성공        | 2026-12-25    |             | 2026-12-29    |             |
