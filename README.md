@@ -77,13 +77,13 @@ coding-test-python/
 
 ## 풀이 현황
 
-- **전체:** 150문제 ([프로그래머스](programmers/README.md) 141문제 · [백준](baekjoon/README.md) 9문제)
+- **전체:** 151문제 ([프로그래머스](programmers/README.md) 142문제 · [백준](baekjoon/README.md) 9문제)
 
-### [프로그래머스](programmers/README.md) (141문제)
+### [프로그래머스](programmers/README.md) (142문제)
 
 | Lv.0 | Lv.1 | Lv.2 | Lv.3 | 합계 |
 | ---- | ---- | ---- | ---- | ---- |
-| 133  | 4    | 3    | 1    | 141  |
+| 133  | 4    | 4    | 1    | 142  |
 
 ### [백준](baekjoon/README.md) (9문제)
 
@@ -108,3 +108,4 @@ coding-test-python/
 | 프로그래머스 | 42584  | [주식가격](https://school.programmers.co.kr/learn/courses/30/lessons/42584)                     | 2026-12-23    | 성공        | 2026-12-25    | 성공        | 2026-12-29    |             |
 | 백준         | 2493   | [탑](https://acmicpc.net/problem/2493)                                                          | 2026-12-23    | 성공        | 2026-12-25    | 성공        | 2026-12-29    |             |
 | 백준         | 1874   | [스택 수열](https://acmicpc.net/problem/1874)                                                   | 2026-12-23    | 성공        | 2026-12-25    | 성공        | 2026-12-29    |             |
+| 프로그래머스 | 12949  | [행렬의 곱셈](https://school.programmers.co.kr/learn/courses/30/lessons/12949)                  | 2026-12-27    |             | 2026-12-29    |             | 2027-01-02    |             |
