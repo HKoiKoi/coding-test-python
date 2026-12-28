@@ -21,7 +21,7 @@ def solution(N, stages):
     players = len(stages)
     stay = [0] * (N + 2)
     failures = {}
-    
+
     for stage in stages:
         stay[stage] += 1
 
