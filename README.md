@@ -77,13 +77,13 @@ coding-test-python/
 
 ## 풀이 현황
 
-- **전체:** 158문제 ([프로그래머스](programmers/README.md) 149문제 · [백준](baekjoon/README.md) 9문제)
+- **전체:** 162문제 ([프로그래머스](programmers/README.md) 153문제 · [백준](baekjoon/README.md) 9문제)
 
-### [프로그래머스](programmers/README.md) (149문제)
+### [프로그래머스](programmers/README.md) (153문제)
 
 | Lv.0 | Lv.1 | Lv.2 | Lv.3 | 합계 |
 | ---- | ---- | ---- | ---- | ---- |
-| 139  | 5    | 4    | 1    | 149  |
+| 143  | 5    | 4    | 1    | 153  |
 
 ### [백준](baekjoon/README.md) (9문제)
 
