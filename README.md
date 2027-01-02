@@ -77,13 +77,13 @@ coding-test-python/
 
 ## 풀이 현황
 
-- **전체:** 162문제 ([프로그래머스](programmers/README.md) 153문제 · [백준](baekjoon/README.md) 9문제)
+- **전체:** 170문제 ([프로그래머스](programmers/README.md) 161문제 · [백준](baekjoon/README.md) 9문제)
 
-### [프로그래머스](programmers/README.md) (153문제)
+### [프로그래머스](programmers/README.md) (161문제)
 
 | Lv.0 | Lv.1 | Lv.2 | Lv.3 | 합계 |
 | ---- | ---- | ---- | ---- | ---- |
-| 143  | 5    | 4    | 1    | 153  |
+| 150  | 5    | 5    | 1    | 161  |
 
 ### [백준](baekjoon/README.md) (9문제)
 
@@ -112,3 +112,4 @@ coding-test-python/
 | 프로그래머스 | 42889  | [실패율](https://school.programmers.co.kr/learn/courses/30/lessons/42889)                                         | 2026-12-28    | 성공        | 2026-12-30    | 성공        | 2027-01-03    |             |
 | 프로그래머스 | 181872 | [특정 문자열로 끝나는 가장 긴 부분 문자열 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/181872) | 2026-12-29    | 성공        | 2026-12-31    | 성공        | 2027-01-04    |             |
 | 프로그래머스 | 49994  | [방문 길이](https://school.programmers.co.kr/learn/courses/30/lessons/49994)                                      | 2027-01-03    |             | 2027-01-05    |             | 2027-01-09    |             |
+| 프로그래머스 | 120894 | [영어가 싫어요](https://school.programmers.co.kr/learn/courses/30/lessons/120894)                                 | 2027-01-03    |             | 2027-01-05    |             | 2027-01-09    |             |
