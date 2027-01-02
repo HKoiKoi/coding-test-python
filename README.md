@@ -111,3 +111,4 @@ coding-test-python/
 | 프로그래머스 | 12949  | [행렬의 곱셈](https://school.programmers.co.kr/learn/courses/30/lessons/12949)                                    | 2026-12-27    | 성공        | 2026-12-29    | 성공        | 2027-01-02    | 성공        |
 | 프로그래머스 | 42889  | [실패율](https://school.programmers.co.kr/learn/courses/30/lessons/42889)                                         | 2026-12-28    | 성공        | 2026-12-30    | 성공        | 2027-01-03    |             |
 | 프로그래머스 | 181872 | [특정 문자열로 끝나는 가장 긴 부분 문자열 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/181872) | 2026-12-29    | 성공        | 2026-12-31    | 성공        | 2027-01-04    |             |
+| 프로그래머스 | 49994  | [방문 길이](https://school.programmers.co.kr/learn/courses/30/lessons/49994)                                      | 2027-01-03    |             | 2027-01-05    |             | 2027-01-09    |             |
